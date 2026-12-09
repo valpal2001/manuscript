@@ -28,3 +28,29 @@
 	--measure: 34em;
 }
 
+body {
+	background-color: var(--color-paper);
+	color: var(--color-ink);
+	font-family: var(--font-latin);
+	font-size: var(--size-base);
+	line-height: 1.5;
+	padding: var(--space-m);
+}
+
+article {
+	max-inline-size: var(--measure);
+	margin-inline: auto;
+}
+
+p {
+	margin-block-end: var(--space);
+}
+
+a {
+	color: inherit;
+	text-decoration-color: var(--color-seal);
+}
+
+cite {
+	font-style: italic;
+}
