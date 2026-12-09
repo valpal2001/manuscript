@@ -1,0 +1,30 @@
+:root {
+	/* Color */
+	--color-paper: #f2eee3;
+	--color-ink: #1b1915;
+	--color-ink-muted: #8a8272;
+	--color-seal: #a8321e;
+
+	/* Type families */
+	--font-latin: 'Cormorant Garamond', serif;
+	--font-han: 'Noto Serif TC', serif;
+
+	/*Type Scale is a perfect fourth (4:3)*/
+
+	--ratio: 1.333;
+	--size-small: calc(var(--size-base) / var(--ratio));
+	--size-medium: calc(var(--size-base) * var(--ratio));
+	--size-large: calc(var(--size-medium) * var(--ratio));
+	--size-display: calc(var(--size-large) * var(--ratio));
+
+	/* Spacing  */
+	--space: 1rem;
+	--space-s: calc(var(--space) * 0.5);
+	--space-m: calc(var(--space) * 1.5);
+	--space-l: calc(var(--space) * 3);
+
+	/* Lines and measure */
+	--rule: 1px solid var(--color-ink);
+	--measure: 34em;
+}
+
