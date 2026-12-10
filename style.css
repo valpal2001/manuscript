@@ -11,7 +11,7 @@
 
 	/*Type Scale is a perfect fourth (4:3)*/
 
-	--ratio: 1.333;
+	--ratio: calc(4 / 3);
 	--size-small: calc(var(--size-base) / var(--ratio));
 	--size-medium: calc(var(--size-base) * var(--ratio));
 	--size-large: calc(var(--size-medium) * var(--ratio));
