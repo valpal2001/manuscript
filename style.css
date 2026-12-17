@@ -1,9 +1,9 @@
 :root {
 	/* Color */
-	--color-paper: #f2eee3;
-	--color-ink: #1b1915;
-	--color-ink-muted: #8a8272;
-	--color-seal: #a8321e;
+	--color-indigo: #1e2b4a;
+	--color-paper: #e9ddc2;
+	--color-paper-dark: #dccdae;
+	--color-seal: #c8362a;
 
 	/* Type families */
 	--font-latin: 'Cormorant Garamond', serif;
